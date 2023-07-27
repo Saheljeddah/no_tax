@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include no_tax *.css
+recursive-include no_tax *.csv
+recursive-include no_tax *.html
+recursive-include no_tax *.ico
+recursive-include no_tax *.js
+recursive-include no_tax *.json
+recursive-include no_tax *.md
+recursive-include no_tax *.png
+recursive-include no_tax *.py
+recursive-include no_tax *.svg
+recursive-include no_tax *.txt
+recursive-exclude no_tax *.pyc
